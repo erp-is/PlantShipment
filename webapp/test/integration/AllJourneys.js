@@ -7,7 +7,7 @@ sap.ui.define([
 
 	Opa5.extendConfig({
 		arrangements: new Startup(),
-		viewNamespace: "com.erpis.shiperp.ewm.planshipment.view.",
+		viewNamespace: "com.erpis.shiperp.planshipment.view.",
 		autoWait: true
 	});
 });

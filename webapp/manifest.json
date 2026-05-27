@@ -1,7 +1,7 @@
 {
 	"_version": "1.9.0",
 	"sap.app": {
-		"id": "com.erpis.shiperp.ewm.planshipment",
+		"id": "com.erpis.shiperp.planshipment",
 		"type": "application",
 		"i18n": "i18n/i18n.properties",
 		"title": "{{appTitle}}",
@@ -51,7 +51,7 @@
 			]
 		},
 		"rootView": {
-			"viewName": "com.erpis.shiperp.ewm.planshipment.view.App",
+			"viewName": "com.erpis.shiperp.planshipment.view.App",
 			"type": "XML",
 			"async": true,
 			"id": "app"
@@ -72,7 +72,7 @@
 			"i18n": {
 				"type": "sap.ui.model.resource.ResourceModel",
 				"settings": {
-					"bundleName": "com.erpis.shiperp.ewm.planshipment.i18n.i18n"
+					"bundleName": "com.erpis.shiperp.planshipment.i18n.i18n"
 				}
 			},
 			"": {
@@ -84,7 +84,7 @@
 			"config": {
 				"routerClass": "sap.f.routing.Router",
 				"viewType": "XML",
-				"viewPath": "com.erpis.shiperp.ewm.planshipment.view",
+				"viewPath": "com.erpis.shiperp.planshipment.view",
 				"controlId": "app",
 				"controlAggregation": "pages",
 				"bypassed": {

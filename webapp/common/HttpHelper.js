@@ -1,7 +1,7 @@
 sap.ui.define([
 	"sap/m/MessageBox",
 	"sap/ui/core/BusyIndicator",
-	"com/erpis/shiperp/ewm/planshipment/common/Utils",
+	"com/erpis/shiperp/planshipment/common/Utils",
 ], function (MessageBox, BusyIndicator, Utils) {
 	"use strict";
 

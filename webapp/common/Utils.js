@@ -1,6 +1,6 @@
 sap.ui.define([], function () {
 	"use strict";
-	var sNameSpace = "com.erpis.shiperp.ewm.planshipment.fragment.";
+	var sNameSpace = "com.erpis.shiperp.planshipment.fragment.";
 	return {
 		getFragment: function (sFragmentId, sFragmentName, oController) {
 			var oView = oController.getView();

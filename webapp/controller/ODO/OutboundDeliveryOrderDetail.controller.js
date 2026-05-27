@@ -1,12 +1,12 @@
 sap.ui.define([
-	"com/erpis/shiperp/ewm/planshipment/controller/BaseController",
+	"com/erpis/shiperp/planshipment/controller/BaseController",
 	"sap/ui/model/json/JSONModel",
-	"com/erpis/shiperp/ewm/planshipment/model/formatter",
-	"com/erpis/shiperp/ewm/planshipment/common/HttpHelper"
+	"com/erpis/shiperp/planshipment/model/formatter",
+	"com/erpis/shiperp/planshipment/common/HttpHelper"
 ], function (BaseController, JSONModel, formatter, HttpHelper) {
 	"use strict";
 
-	return BaseController.extend("com.erpis.shiperp.ewm.planshipment.controller.ODO.OutboundDeliveryOrderDetail", {
+	return BaseController.extend("com.erpis.shiperp.planshipment.controller.ODO.OutboundDeliveryOrderDetail", {
 
 		formatter: formatter,
 		oBundle: null, // i18n bundle class

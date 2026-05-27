@@ -1,7 +1,7 @@
 /*global QUnit*/
 
 sap.ui.define([
-	"com/erpis/shiperp/ewm/planshipment/controller/View1.controller"
+	"com/erpis/shiperp/planshipment/controller/View1.controller"
 ], function (Controller) {
 	"use strict";
 

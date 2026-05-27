@@ -1,9 +1,9 @@
 sap.ui.define([
-	"com/erpis/shiperp/ewm/planshipment/controller/BaseController"
+	"com/erpis/shiperp/planshipment/controller/BaseController"
 	], function (BaseController) {
 		"use strict";
 
-		return BaseController.extend("com.erpis.shiperp.ewm.planshipment.controller.NotFound", {
+		return BaseController.extend("com.erpis.shiperp.planshipment.controller.NotFound", {
 
 			onInit: function () {
 				this.getRouter().getTarget("notFound").attachDisplay(this._onNotFoundDisplayed, this);

@@ -5,7 +5,7 @@ sap.ui.getCore().attachInit(function () {
 	"use strict";
 
 	sap.ui.require([
-		"com/erpis/shiperp/ewm/planshipment/test/integration/AllJourneys"
+		"com/erpis/shiperp/planshipment/test/integration/AllJourneys"
 	], function () {
 		QUnit.start();
 	});

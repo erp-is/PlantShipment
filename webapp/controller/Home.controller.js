@@ -1,14 +1,14 @@
 sap.ui.define([
-	"com/erpis/shiperp/ewm/planshipment/controller/BaseController",
+	"com/erpis/shiperp/planshipment/controller/BaseController",
 	"sap/ui/model/json/JSONModel",
-	"com/erpis/shiperp/ewm/planshipment/model/formatter",
+	"com/erpis/shiperp/planshipment/model/formatter",
 	"sap/m/MessageBox",
-	"com/erpis/shiperp/ewm/planshipment/common/Utils",
+	"com/erpis/shiperp/planshipment/common/Utils",
 	"sap/ui/model/Filter"
 ], function (BaseController, JSONModel, formatter, MessageBox, Utils, Filter) {
 	"use strict";
 
-	return BaseController.extend("com.erpis.shiperp.ewm.planshipment.controller.Home", {
+	return BaseController.extend("com.erpis.shiperp.planshipment.controller.Home", {
 
 		formatter: formatter,
 

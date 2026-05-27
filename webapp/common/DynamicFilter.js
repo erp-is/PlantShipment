@@ -1,7 +1,7 @@
 sap.ui.define([
 	"sap/ui/model/Filter",
 	"sap/ui/model/FilterOperator",
-	"com/erpis/shiperp/ewm/planshipment/common/Utils",
+	"com/erpis/shiperp/planshipment/common/Utils",
 ], function (Filter, FilterOperator, Utils) {
 	"use strict";
 	return {

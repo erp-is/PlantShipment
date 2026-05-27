@@ -1,10 +1,10 @@
 sap.ui.define([
-	"com/erpis/shiperp/ewm/planshipment/controller/BaseController",
+	"com/erpis/shiperp/planshipment/controller/BaseController",
 	"sap/ui/model/json/JSONModel"
 ], function (BaseController, JSONModel) {
 	"use strict";
 
-	return BaseController.extend("com.erpis.shiperp.ewm.planshipment.controller.App", {
+	return BaseController.extend("com.erpis.shiperp.planshipment.controller.App", {
 
 		onInit: function () {
 			var oViewModel;

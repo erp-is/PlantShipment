@@ -1,12 +1,12 @@
 sap.ui.define([
 	"sap/ui/core/UIComponent",
 	"sap/ui/Device",
-	"com/erpis/shiperp/ewm/planshipment/model/models",
-	"com/erpis/shiperp/ewm/planshipment/controller/ErrorHandler"
+	"com/erpis/shiperp/planshipment/model/models",
+	"com/erpis/shiperp/planshipment/controller/ErrorHandler"
 ], function (UIComponent, Device, models, ErrorHandler) {
 	"use strict";
 
-	return UIComponent.extend("com.erpis.shiperp.ewm.planshipment.Component", {
+	return UIComponent.extend("com.erpis.shiperp.planshipment.Component", {
 
 		metadata: {
 			manifest: "json"

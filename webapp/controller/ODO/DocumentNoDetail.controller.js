@@ -1,19 +1,19 @@
 /*global location*/
 sap.ui.define([
-	"com/erpis/shiperp/ewm/planshipment/controller/BaseController",
+	"com/erpis/shiperp/planshipment/controller/BaseController",
 	"sap/ui/model/json/JSONModel",
 	"sap/ui/core/routing/History",
-	"com/erpis/shiperp/ewm/planshipment/model/formatter",
+	"com/erpis/shiperp/planshipment/model/formatter",
 	"sap/ui/model/Filter",
 	"sap/ui/model/FilterOperator",
 	"sap/m/MessageToast",
 	"sap/m/MessageBox",
-	"com/erpis/shiperp/ewm/planshipment/common/Utils",
-	"com/erpis/shiperp/ewm/planshipment/common/HttpHelper"
+	"com/erpis/shiperp/planshipment/common/Utils",
+	"com/erpis/shiperp/planshipment/common/HttpHelper"
 ], function (BaseController, JSONModel, History, formatter, Filter, FilterOperator, MessageToast, MessageBox, Utils, HttpHelper) {
 	"use strict";
 
-	return BaseController.extend("com.erpis.shiperp.ewm.planshipment.controller.ODO.DocumentNoDetail", {
+	return BaseController.extend("com.erpis.shiperp.planshipment.controller.ODO.DocumentNoDetail", {
 
 		formatter: formatter,
 		oBundle: null, // i18n bundle class

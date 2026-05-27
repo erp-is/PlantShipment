@@ -4,7 +4,7 @@ sap.ui.define([], function () {
 	return {
 
 		getTransparentLogoLink: function (sDummy) {
-			var sRootPath = jQuery.sap.getModulePath("com.erpis.shiperp.ewm.planshipment");
+			var sRootPath = jQuery.sap.getModulePath("com.erpis.shiperp.planshipment");
 			return sRootPath + "/image/shiperp_logo.png";
 		},
 

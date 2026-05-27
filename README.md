@@ -10,7 +10,7 @@
 |**Service URL**<br>N/A|
 |**Module Name**<br>planshipment|
 |**Application Title**<br>Plan Shipment EWM|
-|**Namespace**<br>com.erpis.shiperp.ewm|
+|**Namespace**<br>com.erpis.shiperp|
 |**UI5 Theme**<br>sap_horizon|
 |**UI5 Version**<br>1.136.0|
 |**Enable TypeScript**<br>False|

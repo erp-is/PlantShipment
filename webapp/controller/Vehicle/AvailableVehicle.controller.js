@@ -1,24 +1,24 @@
 /*global location*/
 sap.ui.define([
 	"sap/ui/core/library",
-	"com/erpis/shiperp/ewm/planshipment/controller/BaseController",
+	"com/erpis/shiperp/planshipment/controller/BaseController",
 	"sap/ui/model/json/JSONModel",
 	"sap/ui/core/routing/History",
-	"com/erpis/shiperp/ewm/planshipment/model/formatter",
+	"com/erpis/shiperp/planshipment/model/formatter",
 	"sap/ui/model/Filter",
 	"sap/ui/model/FilterOperator",
 	"sap/m/MessageToast",
 	"sap/m/MessageBox",
 	"sap/m/Token",
-	"com/erpis/shiperp/ewm/planshipment/common/Utils",
-	"com/erpis/shiperp/ewm/planshipment/common/DynamicFilter",
+	"com/erpis/shiperp/planshipment/common/Utils",
+	"com/erpis/shiperp/planshipment/common/DynamicFilter",
 ], function (library, BaseController, JSONModel, History, formatter, Filter, FilterOperator, MessageToast, MessageBox, Token, Utils,
 	DynamicFilter) {
 	"use strict";
 
 	var library = library.MessageType;
 
-	return BaseController.extend("com.erpis.shiperp.ewm.planshipment.controller.Vehicle.AvailableVehicle", {
+	return BaseController.extend("com.erpis.shiperp.planshipment.controller.Vehicle.AvailableVehicle", {
 
 		formatter: formatter,
 		oBundle: null, // i18n bundle class

@@ -2,7 +2,7 @@
 
 specVersion: "4.0"
 metadata:
-  name: com.erpis.shiperp.ewm.planshipment
+  name: com.erpis.shiperp.planshipment
 type: application
 framework:
   name: SAPUI5

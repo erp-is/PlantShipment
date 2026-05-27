@@ -10,14 +10,14 @@ sap.ui.define([
 	"sap/m/Link",
 	"sap/m/MessageBox",
 	"sap/ui/core/BusyIndicator",
-	"com/erpis/shiperp/ewm/planshipment/common/Utils"
+	"com/erpis/shiperp/planshipment/common/Utils"
 ], function (library, Controller, JSONModel, History, Filter, FilterOperator, MessagePopover, MessagePopoverItem, Link, MessageBox,
 	BusyIndicator, Utils) {
 	"use strict";
 
 	var library = library.MessageType;
 
-	return Controller.extend("com.erpis.shiperp.ewm.planshipment.controller.BaseController", {
+	return Controller.extend("com.erpis.shiperp.planshipment.controller.BaseController", {
 
 		/**
 		 * Convenience method for accessing the router.
@@ -360,7 +360,7 @@ sap.ui.define([
 		 */
 		_getMessagePopover: function () {
 			if (!this._messagePopover) {
-				this._messagePopover = sap.ui.xmlfragment("com.erpis.shiperp.ewm.planshipment.fragment.MessagePopover", this);
+				this._messagePopover = sap.ui.xmlfragment("com.erpis.shiperp.planshipment.fragment.MessagePopover", this);
 			}
 			this._messagePopover.setModel(this.getModel("messageModel"), "messageModel");
 			return this._messagePopover;

@@ -1,4 +1,4 @@
-<mvc:View controllerName="com.erpis.shiperp.ewm.planshipment.controller.ODO.DocumentNoDetail" xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc"
+<mvc:View controllerName="com.erpis.shiperp.planshipment.controller.ODO.DocumentNoDetail" xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc"
 	xmlns:core="sap.ui.core" xmlns:f="sap.f" xmlns:layout="sap.ui.layout" xmlns:ui="sap.ui.table">
 	<Page title="{i18n>documentNoDetailTitle} {path: 'local>/DocumentNo', formatter: '.formatter.validateDocNo'}">
 		<content>
